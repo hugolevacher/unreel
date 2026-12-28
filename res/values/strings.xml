@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="icon_background">#0B0B0F</color>
+    <string name="app_name">Unreel</string>
+    <string name="description">Closes Instagram Reels (except ones sent in DMs) and covers the Home feed and the Explore grid. Only sees Instagram, and has no internet access.</string>
+    <string name="open_following">Tap to see posts from people you follow</string>
+    <string name="status_on">Unreel is on. Open Instagram and enjoy the quiet.</string>
+    <string name="status_off">Unreel is off</string>
+    <string name="step_enable">1. Tap the button below, choose Unreel in the list (it may be under \"Downloaded apps\") and turn it on.</string>
+    <string name="open_accessibility">Turn on Unreel</string>
+    <string name="step_restricted">2. Did Android say \"Restricted setting\"? This is normal for apps installed outside the Play Store. Tap the button below, then ⋮ at the top right, then \"Allow restricted settings\". Come back here and do step 1 again.</string>
+    <string name="open_app_info">Android blocked it</string>
+    <string name="turn_off">Accessibility settings</string>
+</resources>
