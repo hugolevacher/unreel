@@ -6,6 +6,12 @@ Unreel blocks Reels and hides the endless feed in the official Instagram app for
 
 **[Download the latest APK](https://github.com/hugolevacher/unreel/releases/latest/download/unreel.apk)** (Android 14 or newer)
 
+<p align="center">
+  <img src="docs/home.png" width="250" alt="Instagram Home with only the stories visible and the feed covered in black">
+  <img src="docs/search.png" width="250" alt="Instagram Search with the Explore grid covered in black">
+  <img src="docs/setup.png" width="250" alt="Unreel setup screen with the two steps to turn it on">
+</p>
+
 ## What it does
 
 | Where | What you see |
